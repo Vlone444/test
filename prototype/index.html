@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Kilo Coach</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="side" id="side" aria-label="Menu"></aside>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <main class="view" id="view"></main>
+  </div>
+</div>
+<div id="login-root" hidden></div>
+<div class="scrim" id="scrim" data-act="nav-close" hidden></div>
+<div id="modal-root"></div>
+<div class="rest" id="rest" role="status" hidden>
+  <div><div class="rest-t" id="rest-t">Repos</div><div class="rest-n" id="rest-n">0:00</div></div>
+  <div class="rest-bar"><i id="rest-bar"></i></div>
+  <button class="btn sm" data-act="rest-plus">+15 s</button>
+  <button class="btn sm" data-act="rest-skip">Passer</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
